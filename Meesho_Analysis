@@ -1,0 +1,40 @@
+# Meesho Sales Analysis Dashboard
+
+## 📊 Project Overview
+
+This project is an interactive **Excel Sales Analysis Dashboard** created using **dummy Meesho sales and customer data**. The purpose of this project is to analyze customer purchasing behavior and identify meaningful business insights through data analysis and visualization.
+
+## 🔍 Key Analysis
+
+The dashboard includes analysis of:
+
+* 💰 Total Revenue
+* 📦 Total Number of Orders
+* ⭐ Average Customer Rating
+* 💵 Average Order Value
+* 🚚 Average Delivery Days
+* 📅 Monthly Sales Performance
+* 👩‍🦰👨 Gender-wise Sales Analysis
+* 👥 Customer Age Analysis
+* 🛍️ Product-wise Sales Performance
+* 💳 Payment Method Analysis
+* 📍 Location/State-wise Analysis
+
+## 🛠️ Tools Used
+
+* Microsoft Excel
+* Pivot Tables
+* Data Analysis
+* Excel Formulas
+* Data Visualization and Dashboard Creation
+
+## 📁 Dataset
+
+The project uses **dummy data created for learning and portfolio purposes**. The data includes customer details, gender, age, location, order details, product categories, payment methods, delivery information, ratings, and sales amounts.
+
+## 🎯 Project Objective
+
+The objective of this project is to practice **data cleaning, data analysis, Excel reporting, and dashboard creation** while understanding customer behavior and sales trends.
+
+> **Note:** This project is created for educational and portfolio purposes only. The data does not represent actual Meesho business data.
+> ::: 
